@@ -1,0 +1,37 @@
+{
+  "Deny-Aa-Local-Auth": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('aaLocalAuth')]"
+      }
+    }
+  },
+  "Deny-Aa-Managed-Identity": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('aaManagedIdentity')]"
+      }
+    }
+  },
+  "Deny-Aa-Variables-Encrypt": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('aaVariablesEncryption')]"
+      }
+    }
+  },
+  "Modify-Aa-Local-Auth": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('aaModifyLocalAuth')]"
+      }
+    }
+  },
+  "Modify-Aa-Public-Network-Access": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('aaModifyPublicNetworkAccess')]"
+      }
+    }
+  }
+}

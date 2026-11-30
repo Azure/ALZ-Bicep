@@ -30,7 +30,7 @@
   "Modify-Aa-Local-Auth": {
     "parameters": {
       "effect": {
-        "value": "[[parameters('aaModifyLocalAUth')]"
+        "value": "[[parameters('aaModifyLocalAuth')]"
       }
     }
   },
