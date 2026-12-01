@@ -572,6 +572,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-ApiManagement'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-ApiManagement'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-App'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/7a860e27-9ca2-4fc6-822d-c2d248c300df'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-App'].parameters
@@ -621,6 +628,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-BotService-Token'
+				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/6a4e6f44-f2af-4082-9702-033c9e88b9f8'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-BotService-Token'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-CognitiveSearch'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/fbc14a67-53e4-4932-abcc-2049c6706009'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-CognitiveSearch'].parameters
@@ -629,7 +643,7 @@ var varCustomPolicySetDefinitionsArray = [
 			}
 			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-CognitiveServices'
-				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/c4bc6f10-cb41-49eb-b000-d5ab82e2a091'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-CognitiveServices'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-CognitiveServices'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
@@ -670,6 +684,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '2.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-CosmosPostgreSQL'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-CosmosPostgreSQL'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-Databricks-Browser-AuthN'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/0eddd7f3-3d9b-4927-a07a-806e8ac9486c'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-Databricks-Browser-AuthN'].parameters
@@ -694,6 +715,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionReferenceId: 'DINE-Private-DNS-Azure-DataFactory-Portal'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/86cd96e1-1745-420d-94d4-d3f2fe415aa4'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-DataFactory-Portal'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-DigitalTwins'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-DigitalTwins'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
 			}
@@ -736,6 +764,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionReferenceId: 'DINE-Private-DNS-Azure-HDInsight'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/43d6e3bd-fc6a-4b44-8b4d-2151d8736a11'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-HDInsight'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-HealthDataServices'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic-MultiZone'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-HealthDataServices'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
 			}
@@ -789,6 +824,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-ManagedHSM'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-ManagedHSM'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-MediaServices-Key'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/b4a7f6c1-585e-4177-ad5b-c2c93f4bb991'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-MediaServices-Key'].parameters
@@ -820,6 +862,41 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionReferenceId: 'DINE-Private-DNS-Azure-Monitor'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/437914ee-c176-4fff-8986-7e05eb971365'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-Monitor'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-MySQL'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-MySQL'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-PostgreSQL'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-PostgreSQL'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-PowerBI'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic-MultiZone'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-PowerBI'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-Purview-Account'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-Purview-Account'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-Purview-Portal'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-Purview-Portal'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
 			}
@@ -857,6 +934,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-Site-Recovery-Backup'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*-preview'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-SqlServer'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-SqlServer'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
 			}
 			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-Storage-Blob'
