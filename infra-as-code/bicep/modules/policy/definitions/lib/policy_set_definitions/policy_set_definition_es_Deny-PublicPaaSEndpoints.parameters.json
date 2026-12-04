@@ -265,6 +265,13 @@
       }
     }
   },
+  "ManagedRedisDenyPublicIP": {
+    "parameters": {
+      "effect": {
+        "value": "[[parameters('ManagedRedisPublicIpDenyEffect')]"
+      }
+    }
+  },
   "MariaDbDenyPublicIP": {
     "parameters": {
       "effect": {

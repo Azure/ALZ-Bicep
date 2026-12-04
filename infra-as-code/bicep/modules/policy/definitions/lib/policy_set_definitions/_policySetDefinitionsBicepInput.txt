@@ -324,6 +324,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'ManagedRedisDenyPublicIP'
+				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/0f8a6cc3-040f-4b9b-8828-b37490729517'
+				definitionParameters: varPolicySetDefinitionEsDenyPublicPaaSEndpointsParameters.ManagedRedisDenyPublicIP.parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*-preview'
+			}
+			{
 				definitionReferenceId: 'MariaDbDenyPublicIP'
 				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/fdccbe47-f3e3-4213-ad5d-ea459b2fa077'
 				definitionParameters: varPolicySetDefinitionEsDenyPublicPaaSEndpointsParameters.MariaDbDenyPublicIP.parameters
@@ -827,6 +834,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionReferenceId: 'DINE-Private-DNS-Azure-ManagedHSM'
 				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-ManagedHSM'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-ManagedRedis'
+				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/7473e756-98d9-4d10-9a22-8101ef32cd74'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-ManagedRedis'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
 			}
