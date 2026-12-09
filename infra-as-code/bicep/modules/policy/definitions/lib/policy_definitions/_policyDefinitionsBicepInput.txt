@@ -535,6 +535,14 @@
 	libDefinition: loadJsonContent('lib/policy_definitions/policy_definition_es_Deploy-PostgreSQL-sslEnforcement.json')
 }
 {
+	name: 'Deploy-Private-DNS-CognitiveServices'
+	libDefinition: loadJsonContent('lib/policy_definitions/policy_definition_es_Deploy-Private-DNS-CognitiveServices.json')
+}
+{
+	name: 'Deploy-Private-DNS-Generic-MultiZone'
+	libDefinition: loadJsonContent('lib/policy_definitions/policy_definition_es_Deploy-Private-DNS-Generic-MultiZone.json')
+}
+{
 	name: 'Deploy-Private-DNS-Generic'
 	libDefinition: loadJsonContent('lib/policy_definitions/policy_definition_es_Deploy-Private-DNS-Generic.json')
 }
