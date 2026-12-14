@@ -29,6 +29,9 @@
       },
       "isAIPromptEvidenceEnabled": {
         "value": "[[parameters('ascForAIIsAIPromptEvidenceEnabled')]"
+      },
+      "isAIPromptSharingWithPurviewEnabled": {
+        "value": "false"
       }
     }
   },
