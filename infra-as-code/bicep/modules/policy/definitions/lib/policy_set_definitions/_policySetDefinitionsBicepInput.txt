@@ -755,7 +755,7 @@ var varCustomPolicySetDefinitionsArray = [
 			}
 			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-EventHubNamespace'
-				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/ed66d4f5-8220-45dc-ab4a-20d1749c74e6'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic-MultiZone'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-EventHubNamespace'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
@@ -887,6 +887,13 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-NotificationHubsNamespace'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-NotificationHubsNamespace'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-PostgreSQL'
 				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-PostgreSQL'].parameters
@@ -922,8 +929,15 @@ var varCustomPolicySetDefinitionsArray = [
 				definitionVersion: '1.*.*'
 			}
 			{
+				definitionReferenceId: 'DINE-Private-DNS-Azure-RelayNamespace'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic'
+				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-RelayNamespace'].parameters
+				definitionGroups: []
+				definitionVersion: '1.*.*'
+			}
+			{
 				definitionReferenceId: 'DINE-Private-DNS-Azure-ServiceBusNamespace'
-				definitionId: '/providers/Microsoft.Authorization/policyDefinitions/f0fcf93c-c063-4071-9668-c47474bd3564'
+				definitionId: '${varTargetManagementGroupResourceId}/providers/Microsoft.Authorization/policyDefinitions/Deploy-Private-DNS-Generic-MultiZone'
 				definitionParameters: varPolicySetDefinitionEsDeployPrivateDNSZonesParameters['DINE-Private-DNS-Azure-ServiceBusNamespace'].parameters
 				definitionGroups: []
 				definitionVersion: '1.*.*'
